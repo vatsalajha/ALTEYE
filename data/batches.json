@@ -1,0 +1,52 @@
+[
+ {
+  "source": "in-assam",
+  "at": "2026-12-23T07:34:10.395Z",
+  "asOf": "2023-12-12",
+  "records": 43669,
+  "root": "296a35f9f29a63c333fbdf9eeb7854e283484958ad005f3fc6192488e97ce527",
+  "added": 43669,
+  "changed": 0,
+  "removed": 0
+ },
+ {
+  "source": "wb",
+  "at": "2026-12-23T07:58:13.075Z",
+  "asOf": "2026-12-23",
+  "records": 92185,
+  "root": "36be238004168cc84b32bfb9ebc3872d19f533e344456acf0d0b9d86401e3cb8",
+  "added": 92185,
+  "changed": 0,
+  "removed": 0
+ },
+ {
+  "source": "ph-dpwh",
+  "at": "2026-12-23T08:07:13.488Z",
+  "asOf": "2026-12-23",
+  "records": 269526,
+  "root": "65ad3e7afeb00901c222363f3b770bf5fce6649e60fa86489785cdd27ade028e",
+  "added": 269526,
+  "changed": 0,
+  "removed": 0
+ },
+ {
+  "source": "us-federal",
+  "at": "2026-12-23T08:09:25.114Z",
+  "asOf": "2026-12-23",
+  "records": 31562,
+  "root": "64b9fdd032aad4ed58ef740d75cfe207daa8f03c0a155e81faf8f245ea059b05",
+  "added": 31562,
+  "changed": 0,
+  "removed": 0
+ },
+ {
+  "source": "in-mplads",
+  "at": "2026-12-23T08:27:17.584Z",
+  "asOf": "2026-12-23",
+  "records": 149304,
+  "root": "e0f31b318a195615205c9d938e8cc83765fda0402450ddf14779216ad96ba4fc",
+  "added": 149304,
+  "changed": 0,
+  "removed": 0
+ }
+]

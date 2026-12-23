@@ -1,0 +1,21 @@
+/* Cobalt enamel, white lettering and red-oxide primer: the board at every work site in South Asia. */
+:root {
+  color-scheme: light;
+  --page: #f2f4f7; --paper: #ffffff; --ink: #14203a; --soft: #515d76; --line: #d3dae5; --line-strong: #97a3b8;
+  --board: #1443a6; --board-deep: #0f3585; --on-board: #ffffff; --on-board-soft: #cfdcfa;
+  --link: #1443a6; --mark: #1443a6; --mark-quiet: #a9bbdf;
+  --oxide: #a2381f; --oxide-bg: #fbeee9; --ok: #17704a; --ok-bg: #e6f4ec; --focus: #e09a00;
+  --font: "Anek Latin Variable", "Noto Sans", system-ui, sans-serif;
+  --t-s: .875rem; --t-m: 1.0625rem; --t-l: 1.3125rem; --t-xl: 1.75rem; --t-xxl: clamp(2.4rem, 1.3rem + 4.4vw, 4.5rem);
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 36px; --s7: 56px; --s8: 88px;
+  --round: 4px; --wide: 1200px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b1220; --paper: #121b2d; --ink: #e9eef8; --soft: #a3b0ca; --line: #26334d; --line-strong: #55658a;
+    --board: #1a47aa; --board-deep: #123682; --on-board: #ffffff; --on-board-soft: #cbd9fa;
+    --link: #94b5ff; --mark: #6f98f5; --mark-quiet: #33496f;
+    --oxide: #f39a82; --oxide-bg: #2f1c1a; --ok: #6fd0a0; --ok-bg: #142c23; --focus: #ffc23d;
+  }
+}
